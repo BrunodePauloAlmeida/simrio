@@ -1,0 +1,14 @@
+{
+  "name": "simrio",
+  "version": "0.1.0",
+  "description": "A city-building game on the real map of Rio de Janeiro: a deterministic simulation grows, densifies or empties each of the city's ~1 million real lots within the zoning rules.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test \"test/**/*.test.ts\""
+  }
+}

@@ -1,0 +1,21 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Browser tests
+playwright-report/
+test-results/
+
+# Local data and logs
+/data/
+*.log
+
+# Windows download marks
+*:Zone.Identifier
